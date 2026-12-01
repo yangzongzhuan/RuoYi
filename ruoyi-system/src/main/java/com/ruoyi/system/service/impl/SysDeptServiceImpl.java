@@ -339,8 +339,10 @@ public class SysDeptServiceImpl implements ISysDeptService
         {
             for (int i = 0; i < deptIds.length; i++)
             {
+                Long deptId = Convert.toLong(deptIds[i]);
+                checkDeptDataScope(deptId);
                 SysDept dept = new SysDept();
-                dept.setDeptId(Convert.toLong(deptIds[i]));
+                dept.setDeptId(deptId);
                 dept.setOrderNum(Convert.toInt(orderNums[i]));
                 deptMapper.updateDeptSort(dept);
             }
