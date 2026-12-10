@@ -23,7 +23,7 @@
         </div>
         <div class="col-sm-5">
             <h2>若依后台管理框架</h2>
-            <p>一直想做一款后台管理系统，看了很多优秀的开源项目但是发现没有合适自己的。于是利用空闲休息时间开始自己写一套后台系统。如此有了若依管理系统。，她可以用于所有的Web应用程序，如<b>网站管理后台</b>，<b>网站会员中心</b>，<b>CMS</b>，<b>CRM</b>，<b>OA</b>等等，当然，您也可以对她进行深度定制，以做出更强系统。所有前端后台代码封装过后十分精简易上手，出错概率低。同时支持移动客户端访问。系统会陆续更新一些实用功能。</p>
+            <p>一直想做一款后台管理系统，看了很多优秀的开源项目但是发现没有合适自己的。于是利用空闲休息时间开始自己写一套后台系统。如此有了若依管理系统。她可以用于所有的Web应用程序，如<b>网站管理后台</b>，<b>网站会员中心</b>，<b>CMS</b>，<b>CRM</b>，<b>OA</b>等等，当然，您也可以对她进行深度定制，以做出更强系统。所有前端后台代码封装过后十分精简易上手，出错概率低。同时支持移动客户端访问。系统会陆续更新一些实用功能。</p>
             <p>
                 <b>当前版本：</b><span>v[[${version}]]</span>
             </p>
@@ -87,10 +87,54 @@
                             <div class="panel panel-default">
 								<div class="panel-heading">
 								   <h5 class="panel-title">
+									   <a data-toggle="collapse" data-parent="#version" href="#v484">v4.8.4</a><code class="pull-right">2026.12.10</code>
+								   </h5>
+								</div>
+								<div id="v484" class="panel-collapse collapse in">
+									<div class="panel-body">
+									   <ol>
+									        <li>支持多sheet导出</li>
+									        <li>删除用户头像校验地址</li>
+									        <li>禁止html后缀文件上传</li>
+									        <li>新增代码生成详情页功能</li>
+									        <li>新增数据库异常全局提示</li>
+									        <li>通知公告新增阅读用户列表</li>
+									        <li>数据权限注解支持自定义字段名</li>
+									        <li>在线用户踢下线清理SessionData</li>
+									        <li>校验字典数据在同类型内是否唯一</li>
+									        <li>限制修改菜单不能为自己或自己的子菜单</li>
+									        <li>角色权限字符与菜单权限标识增加格式校验</li>
+									        <li>升级poi到最新版本6.0.0</li>
+									        <li>升级yauaa到最新版本8.3.0</li>
+									        <li>升级oshi到最新版本7.7.3</li>
+									        <li>升级shiro到最新版本3.0.1</li>
+									        <li>升级fastjson到最新版2.0.66</li>
+									        <li>升级velocity到最新版本2.4.1</li>
+									        <li>升级pagehelper到最新版4.1.1</li>
+									        <li>升级springdoc到最新版本3.2.0</li>
+									        <li>升级commons.io到最新版本2.22.0</li>
+									        <li>升级spring-boot到最新版本4.1.2</li>
+									        <li>移除创建表功能</li>
+									        <li>优化登录注册实体对象</li>
+									        <li>优化数据权限检查范围</li>
+									        <li>优化字典注解验证提示</li>
+									        <li>优化前端代码防止注入风险</li>
+									        <li>优化后端自定义xss校验注解实现</li>
+									        <li>优化匿名注解Anonymous不设置url问题</li>
+									        <li>优化表格树删除通用请求方法改为POST</li>
+									        <li>优化代码生成同步操作column_type没更新问题</li>
+									        <li>其他细节优化</li>
+										</ol>
+									</div>
+								</div>
+							</div>
+                            <div class="panel panel-default">
+								<div class="panel-heading">
+								   <h5 class="panel-title">
 									   <a data-toggle="collapse" data-parent="#version" href="#v483">v4.8.3</a><code class="pull-right">2026.03.23</code>
 								   </h5>
 								</div>
-								<div id="v483" class="panel-collapse collapse in">
+								<div id="v483" class="panel-collapse collapse">
 									<div class="panel-body">
 									   <ol>
 									        <li>首页新增通知公告消息提醒</li>
